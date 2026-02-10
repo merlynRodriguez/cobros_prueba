@@ -24,7 +24,7 @@ function App() {
   const [cargandoClientes, setCargandoClientes] = useState(false);
   const [cargandoLecturas, setCargandoLecturas] = useState(false);
   const [procesando, setProcesando] = useState(false);
-  const [modoEdicion, setModoEdicion] = useState(false);
+  const [, setModoEdicion] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [mensaje, setMensaje] = useState<string | null>(null);
 
